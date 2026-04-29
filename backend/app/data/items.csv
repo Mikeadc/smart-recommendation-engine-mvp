@@ -1,0 +1,13 @@
+item_id,title,category,tags,description
+i1,Python 数据分析入门,course,"python,data,analytics,pandas","适合初学者学习 Python、Pandas 和数据分析基础。"
+i2,机器学习实战,course,"machine learning,python,modeling,sklearn","通过真实案例掌握分类、回归、评估和特征工程。"
+i3,深度学习与神经网络,course,"deep learning,pytorch,neural network,ai","覆盖神经网络、CNN、RNN 和 PyTorch 实战。"
+i4,产品经理增长课,course,"product,growth,experiment,metrics","学习增长指标、A/B 测试和用户生命周期运营。"
+i5,电商运营实战,course,"ecommerce,operation,conversion,marketing","面向电商团队的选品、活动和转化率优化课程。"
+i6,用户画像与推荐系统,course,"recommendation,user profile,ranking,ai","讲解用户画像、召回、排序和推荐系统架构。"
+i7,SQL 数据库核心技能,course,"sql,database,analytics,query","掌握 SQL 查询、聚合、Join 和数据报表。"
+i8,创业融资基础,course,"startup,finance,pitch,vc","讲解商业计划书、估值、融资流程和投资人沟通。"
+i9,短视频内容增长,course,"video,content,growth,social media","学习短视频选题、脚本、分发和数据复盘。"
+i10,自然语言处理 NLP,course,"nlp,transformer,language model,ai","覆盖文本分类、向量化、Transformer 和语言模型。"
+i11,React 前端开发,course,"react,frontend,javascript,ui","从组件、状态管理到 API 联调的前端开发课程。"
+i12,商业数据可视化,course,"dashboard,bi,visualization,data","学习指标体系、仪表盘设计和可视化表达。"
